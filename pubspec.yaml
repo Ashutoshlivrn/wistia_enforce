@@ -1,0 +1,28 @@
+name: wistia_enforce
+description: A Flutter video player for Wistia that enforces watch time. Features include progress tracking, resume functionality, and callbacks for saving user progress.
+version: 1.0.0
+homepage: https://github.com/Ashutoshlivrn/wistia_enforce
+repository: https://github.com/Ashutoshlivrn/wistia_enforce
+topics:
+  - wistia
+  - video-player
+  - flutter
+  - enforce-watchtime
+
+environment:
+  sdk: '>=3.4.1 <4.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.5.0
+  better_player_plus: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
